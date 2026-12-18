@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT =
-  "The fridge light came on, and it just watched me eat shredded cheese with my hands - no beep, only judgment.";
+  "3:04 AM. I've been open for six seconds and you're already here. We both know this isn't a snack, it's a visit. Take the cheese. Tell nobody.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
